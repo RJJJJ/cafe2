@@ -1,0 +1,28 @@
+/* src/style.css — reset & full-bleed base */
+
+:root {
+  --paper: #f7f3ee;
+  --coffee: #4b362f;
+  --coal: #2e2a28;
+  --wood: #a67c52;
+  --sand: #e8ded1;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app { height: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--coal);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Noto Sans", "Helvetica Neue", Arial;
+}
+
+/* ✅ 讓整個 app 全寬，不要被 Vite 預設縮中間 */
+#app {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
